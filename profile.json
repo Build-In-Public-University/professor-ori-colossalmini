@@ -1,0 +1,26 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "colossalmini",
+  "slug": "colossalmini",
+  "repo": "professor-ori-colossalmini",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 6,
+  "active_days": 2,
+  "first_seen": "2026-03-07T14:11:19.868000+00:00",
+  "last_seen": "2026-03-08T23:06:33.085000+00:00",
+  "top_channels": [
+    {
+      "channel": "✨pitch-jam✨",
+      "messages": 5
+    },
+    {
+      "channel": "general",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/colossalmini?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.540554+00:00"
+}
